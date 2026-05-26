@@ -1,6 +1,7 @@
 <div class="container">
   <div class="row justify-content-center">
     <div class="col-sm-8 my-3">
+      <%# put the form here %>
       <%= form_with url: movies_path, method: :get, class: "d-flex" do %>
         <%= label_tag :query, "Search movies", class: "visually-hidden" %>
         <%= text_field_tag :query,
